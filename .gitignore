@@ -8,7 +8,7 @@ __pycache__/
 .venv
 
 # Experiments / old files
-main.py
+
 main2.py
 banner_tool.py
 asset_tool.py
